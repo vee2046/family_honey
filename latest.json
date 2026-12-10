@@ -1,31 +1,44 @@
 {
   "version": "1.0.3",
   "versionCode": 10003,
-  "notes": "## 家里有 1.0.3\n\n更新内容：\n\n- feat(mobile): 安装包按架构分包 + 并发分片下载 + 更多代理 (521e758)\n\n---\n安装包（按手机 CPU 架构选）：\n\n- `homey-v1.0.3.apk` —— arm64-v8a（20 MB）\n- `homey-v1.0.3.apk-arm32` —— armeabi-v7a（17 MB）",
-  "publishedAt": "2026-12-10T12:45:16Z",
+  "notes": "## 家里有 1.0.3\n\n更新内容：\n\n- fix(release): 分包文件名对称化，清单用显式架构表 (2fba054)\n\n---\n安装包（按手机 CPU 架构选）：\n\n- `homey-v1.0.3-arm64.apk` —— arm64-v8a（20 MB）\n- `homey-v1.0.3-arm32.apk` —— armeabi-v7a（17 MB）",
+  "publishedAt": "2026-12-10T12:53:18Z",
   "minSupportedVersionCode": 1,
   "apk": {
-    "fileName": "homey-v1.0.3.apk-arm32",
-    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
+    "fileName": "homey-v1.0.3-arm32.apk",
+    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
     "urls": [
-      "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-      "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-      "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-      "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32"
+      "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+      "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+      "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+      "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk"
     ],
     "size": 18819520,
     "sha256": "b2cfb7ec0fbedef3ef4791f1e47a4580e9b425135d6ae3c8d4b8026c32fb3dc8"
   },
   "apks": [
     {
-      "abi": "universal",
-      "fileName": "homey-v1.0.3.apk-arm32",
-      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
+      "abi": "arm64-v8a",
+      "fileName": "homey-v1.0.3-arm64.apk",
+      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm64.apk",
       "urls": [
-        "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32",
-        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3.apk-arm32"
+        "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm64.apk",
+        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm64.apk",
+        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm64.apk",
+        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm64.apk"
+      ],
+      "size": 21352314,
+      "sha256": "e4852c1b921b0f853504b27367f69e218c916fe826210bda7f48790937a7f800"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "fileName": "homey-v1.0.3-arm32.apk",
+      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+      "urls": [
+        "https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk",
+        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.3/homey-v1.0.3-arm32.apk"
       ],
       "size": 18819520,
       "sha256": "b2cfb7ec0fbedef3ef4791f1e47a4580e9b425135d6ae3c8d4b8026c32fb3dc8"
