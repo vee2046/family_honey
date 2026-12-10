@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
   "versionCode": 10000,
-  "notes": "## 家里有 1.0.0\n\n更新内容：\n\n- chore(release): 公开仓库的产品介绍与界面素材 (be90c5c)\n- feat(mobile): 应用内检查更新并下载安装 APK (210e15b)\n- feat(release): 签名构建与发版脚本 (e269e95)\n- docs: 补充技术方案与项目说明 (c63e5a1)\n- feat(server): 设备绑定与事件同步后端 (893fd62)\n- feat(mobile): Flutter App 端实现转发识别主链路 (5f993f1)\n- docs: 补齐产品设计文档与可点击 HTML 原型 (9a2369c)\n- chore: 初始化仓库、忽略规则与提交规范 (412b104)\n\n---\n安装包：`homey-v1.0.0.apk`（37 MB）\n\nsha256：`7b8392c506f0b6066db63f472569843c04c1b10b1d6450b73071fde14efeafb1`",
-  "publishedAt": "2026-12-10T12:04:53Z",
+  "notes": "## 家里有 1.0.0\n\n更新内容：\n\n\n\n---\n安装包：`homey-v1.0.0.apk`（37 MB）\n\nsha256：`7b8392c506f0b6066db63f472569843c04c1b10b1d6450b73071fde14efeafb1`",
+  "publishedAt": "2026-12-10T12:15:09Z",
   "minSupportedVersionCode": 1,
   "apk": {
     "fileName": "homey-v1.0.0.apk",
