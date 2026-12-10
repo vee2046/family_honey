@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1,
+  "buildNumber": "1",
+  "notes": "首个公开测试版。\n\n- 老宝端：转发消息进 App 即出结论，支持语音播报\n- 老宝端：上不了网时点一下，逐步教您修好\n- 老宝端：一键报警 110 / 急救 120\n- 大宝端：家庭看板、识别记录、AI 接口配置",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "minSupportedVersionCode": 1,
+  "apk": {
+    "fileName": "homey-v1.0.0.apk",
+    "url": "https://github.com/OWNER/REPO/releases/download/v1.0.0/homey-v1.0.0.apk",
+    "size": 0,
+    "sha256": ""
+  }
+}
