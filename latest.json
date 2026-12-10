@@ -1,51 +1,51 @@
 {
-  "version": "1.0.10",
-  "versionCode": 14010,
-  "baseVersionCode": 10010,
-  "notes": "feat(mobile): 更新装不上时给出网页下载入口，防止旧版卡死\ndocs: 更新测试数量与下载链路说明",
-  "publishedAt": "2026-12-10T14:46:55Z",
+  "version": "1.0.11",
+  "versionCode": 14011,
+  "baseVersionCode": 10011,
+  "notes": "feat(icon): 重做应用图标为琥珀蜂窝格加青绿对勾，全平台资产\nfix(mobile): 下载前清理旧安装包，避免更新目录越积越大",
+  "publishedAt": "2026-12-10T17:32:16Z",
   "minSupportedVersion": "1.0.0",
   "minSupportedVersionCode": 1,
   "apk": {
-    "fileName": "homey-v1.0.10-arm32.apk",
-    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
+    "fileName": "homey-v1.0.11-arm32.apk",
+    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
     "urls": [
-      "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-      "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-      "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-      "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk"
+      "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+      "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+      "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+      "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk"
     ],
-    "size": 18852376,
-    "sha256": "9063b7721ea4cc14e714b5a9189b13b58cb54edb52564735402c5195affe7380"
+    "size": 19030673,
+    "sha256": "4caf3ee2c4acdbcf826eb8877a52e3d46442284b17b1282e7bd19dfef7114b66"
   },
   "apks": [
     {
       "abi": "arm64-v8a",
-      "fileName": "homey-v1.0.10-arm64.apk",
-      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm64.apk",
+      "fileName": "homey-v1.0.11-arm64.apk",
+      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm64.apk",
       "urls": [
-        "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm64.apk",
-        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm64.apk",
-        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm64.apk",
-        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm64.apk"
+        "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm64.apk",
+        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm64.apk",
+        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm64.apk",
+        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm64.apk"
       ],
-      "size": 21352406,
-      "sha256": "8ca4d74c289ca10a7a6abc20e01c45a6556797507e6bc3c9f60927a4e704d6e0",
-      "versionCode": 12010
+      "size": 21530699,
+      "sha256": "7d40cff741d4e6960dd96d99c318314dc9166e59d5ff2f0f74f3a7b4d7a4b2b5",
+      "versionCode": 12011
     },
     {
       "abi": "armeabi-v7a",
-      "fileName": "homey-v1.0.10-arm32.apk",
-      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
+      "fileName": "homey-v1.0.11-arm32.apk",
+      "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
       "urls": [
-        "https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk",
-        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.10/homey-v1.0.10-arm32.apk"
+        "https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+        "https://ghproxy.imciel.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+        "https://gh-proxy.com/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk",
+        "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.11/homey-v1.0.11-arm32.apk"
       ],
-      "size": 18852376,
-      "sha256": "9063b7721ea4cc14e714b5a9189b13b58cb54edb52564735402c5195affe7380",
-      "versionCode": 11010
+      "size": 19030673,
+      "sha256": "4caf3ee2c4acdbcf826eb8877a52e3d46442284b17b1282e7bd19dfef7114b66",
+      "versionCode": 11011
     }
   ]
 }
