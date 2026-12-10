@@ -1,13 +1,17 @@
 {
-  "version": "1.0.1",
-  "versionCode": 10001,
-  "notes": "## 家里有 1.0.1\n\n更新内容：\n\n- fix(family): 大宝端看板改成真实数据，不再写死 (495d745)\n- release: v1.0.0 (92e4a15)\n\n---\n安装包：`homey-v1.0.1.apk`（37 MB）\n\nsha256：`02c55a024419cdafb09d71d0f500bb5bd72aa364c5de6be6c75bf61b0efee6ea`",
-  "publishedAt": "2026-12-10T12:20:15Z",
+  "version": "1.0.2",
+  "versionCode": 10002,
+  "notes": "## 家里有 1.0.2\n\n更新内容：\n\n- fix(release): latest.json 带上多源地址，并作为 Release 资产上传 (e66fbec)\n- feat(mobile): 更新检查改成多源兜底 (9206aad)\n\n---\n安装包：`homey-v1.0.2.apk`（37 MB）\n\nsha256：`66787bf754fc52a9c5fc8aeb4b38e9c560b8d7f5b5c3a564345d5538e85a35bc`",
+  "publishedAt": "2026-12-10T12:26:12Z",
   "minSupportedVersionCode": 1,
   "apk": {
-    "fileName": "homey-v1.0.1.apk",
-    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.1/homey-v1.0.1.apk",
+    "fileName": "homey-v1.0.2.apk",
+    "url": "https://github.com/vee2046/family_honey/releases/download/v1.0.2/homey-v1.0.2.apk",
+    "urls": [
+      "https://github.com/vee2046/family_honey/releases/download/v1.0.2/homey-v1.0.2.apk",
+      "https://ghproxy.net/https://github.com/vee2046/family_honey/releases/download/v1.0.2/homey-v1.0.2.apk"
+    ],
     "size": 39289483,
-    "sha256": "02c55a024419cdafb09d71d0f500bb5bd72aa364c5de6be6c75bf61b0efee6ea"
+    "sha256": "66787bf754fc52a9c5fc8aeb4b38e9c560b8d7f5b5c3a564345d5538e85a35bc"
   }
 }
